@@ -1,0 +1,50 @@
+[
+    {
+        "title": "State your plan first",
+        "tip": "Before coding, outline the high-level approach out loud (data structure, complexity, why it works). Interviewers value clarity."
+    },
+    {
+        "title": "Design small test cases",
+        "tip": "Create tiny inputs (including edge cases) and walk your algorithm step-by-step to catch off-by-one and null cases."
+    },
+    {
+        "title": "Re-derive from invariants",
+        "tip": "If stuck, articulate what must remain true (invariants). For two pointers, think about how moving a pointer preserves correctness."
+    },
+    {
+        "title": "Name variables for meaning",
+        "tip": "Use descriptive names (`left`, `right`, `windowCount`) to reduce mental load and avoid logic mistakes."
+    },
+    {
+        "title": "Time & space tradeoffs",
+        "tip": "Say the brute-force approach, then show how extra memory (hash/set) reduces time — or why a lower bound prevents improvement."
+    },
+    {
+        "title": "Check constraints early",
+        "tip": "Let constraints guide approach (n ≤ 10^5 suggests O(n log n) or better; small alphabets may enable arrays vs maps)."
+    },
+    {
+        "title": "Narrate debugging",
+        "tip": "When a test fails, narrate what happened vs what should have happened; isolate the first divergence."
+    },
+    {
+        "title": "Pattern library",
+        "tip": "Match the problem to patterns: sliding window, two pointers, prefix sums, BFS/DFS, union-find, binary search on answer, heap, trie."
+    },
+    {
+        "title": "Optimize last",
+        "tip": "Get a correct solution first. Only then discuss optimizations and potential refactors."
+    },
+    {
+        "title": "Edge cases checklist",
+        "tip": "Empty inputs, single-element, duplicates, negatives/zeros, sorted/unsorted, ties, very large/small values."
+    },
+    {
+        "title": "Speak complexity",
+        "tip": "Always state Big-O time/space for both the brute-force and final approach."
+    },
+    {
+        "title": "Use helper functions",
+        "tip": "Split code to clarify intent (e.g., `isValidWindow()`, `advanceLeft()`), which also helps with testing."
+    }
+]

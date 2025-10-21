@@ -1,0 +1,20 @@
+# Virtual env
+.venv/
+venv/
+
+# Streamlit cache & local logs
+.streamlit/
+data/sessions.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights / big binaries (just in case)
+*.pt
+*.bin
+*.pth
+
+# OS cruft
+.DS_Store
+Thumbs.db
